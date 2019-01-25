@@ -1,5 +1,7 @@
 Welcome to the ProyectoFinalXam wiki!
 
+link  https://github.com/amarcelaj/ProyectoFinalXam
+
 Proyecto cuenta con 4 pantallas:
 1. Bienvenida a la  aplicacion
 2. Pantalla de maquillajes 
